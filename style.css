@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=BBH+Sans+Hegarty&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Georgian:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    padding: 7vw 9vw 11vw;
+    margin: 0 auto;
+}
+
+.container-1 {
+    display: flex;
+}
+
+h1 {
+    font-family: "Roboto Slab", serif;
+    font-size: 4vw;
+    font-weight: bold;
+}
+
+.text {
+    font-size: 2vw;
+    margin: 5vw 0 3vw;
+    width: 47vw;
+    line-height: 1.5;
+}
+
+.img {
+    margin-left: 12vw;
+    margin-top: 11vw;
+}
+
+.container-2 {
+    display: flex;
+    margin-top: 7vw;
+    align-items: center;
+}
+
+.info {
+    display: flex;
+    align-items: baseline;
+}
+
+.container-2 img {
+    margin-right: 9vw;
+}
+
+.info1 {
+    font-size: 1.5vw;
+    width: 13vw;
+    margin-right: 6vw;
+}
+
+
+@media screen and (min-width: 830px) and (max-width: 1399px) {
+
+    .container {
+        padding: 6.7vw 8.6vw 19.3vw;
+    }
+
+    h1 {
+        font-size: 3.8vw;
+    }
+
+    .text {
+        font-size: 1.7vw;
+        margin: 4.1vw 0 3.2vw;
+        width: 45.9vw;
+    }
+
+    .image {
+        margin-left: 13.5vw;
+        margin-top: 12.0vw;
+        width: 23.0vw;
+        height: 21.7vw;
+    }
+
+    .container-2 {
+        margin-top: 6.7vw;
+    }
+
+    .container-2 img {
+        display: none;
+    }
+
+    .info1 {
+        font-size: 1.3vw;
+        width: 10.4vw;
+        margin-right: 6.6vw;
+    }
+}
+
+
+@media screen and (min-width: 375px) and (max-width: 829px) {
+
+    .container {
+        padding: 14.93vw 8.8vw 20.27vw;
+    }
+
+    h1 {
+        font-size: 6.93vw;
+    }
+
+    .text {
+        font-size: 3.2vw;
+        margin: 6.93vw 0 4.27vw;
+        width: 82.13vw;
+    }
+
+    .container-1 {
+        flex-direction: column;
+    }
+
+    .image {
+        margin-left: 26.67vw;
+        margin-top: 8.53vw;
+        width: 45.33vw;
+        height: 42.67vw;
+    }
+
+    .container-2 {
+        margin-top: 14.93vw;
+    }
+
+    .container-2 img {
+        display: none;
+    }
+
+    .info {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .info1 {
+        font-size: 2.67vw;
+        width: 22.93vw;
+        margin-right: 6.4vw;
+        margin-bottom: 6.4vw;
+    }
+}
